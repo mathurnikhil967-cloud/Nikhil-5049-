@@ -1,0 +1,6 @@
+{
+  "name": "Ultimate Anime Warriors",
+  "description": "A vibrant 3D anime fantasy island multiplayer arena featuring Red vs Blue Team Deathmatch, magical energy powers, crystal collection challenges, third-person camera, and mobile touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
